@@ -46,8 +46,8 @@ tests/          순수 로직(QuickJS)·정적 검사(Python) 테스트
 ## 테스트
 
 ```
-python3 tests/test_core.py     # 자르기 좌표·비율·회전·반전·파일명 100개 검사 (QuickJS)
-python3 tests/test_static.py   # 태그 균형·id·개인정보·CDN·정적 링크·JSON-LD 검사
+python3 tests/test_core.py     # 자르기 좌표·비율·회전·반전·출력 크기·파일명 114개 검사 (QuickJS)
+python3 tests/test_static.py   # 태그 균형·id·개인정보·CDN·정적 링크·JSON-LD 대조 151개 검사
 ```
 
 ## 배포
